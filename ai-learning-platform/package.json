@@ -1,0 +1,14 @@
+{
+  "name": "ai-learning-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personalized AI learning platform built with the MERN stack",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}
